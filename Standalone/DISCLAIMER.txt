@@ -1,0 +1,38 @@
+VLF Analyser V2.1 BETA - Disclaimer and beta status (17 December 2026)
+======================================================================
+
+BETA SOFTWARE
+  VLF Analyser is beta software, and it will stay that way. It is written by
+  an amateur radio astronomer, and although every release is tested before
+  it is published, I cannot promise that every bug or problem has been found
+  and removed. For that reason no version is ever declared final: every
+  release carries the BETA label.
+
+NO WARRANTY
+  The software is provided free of charge and "as is", without any warranty
+  or guarantee of any kind, express or implied - including any guarantee
+  that it is fit for a particular purpose or that its results are correct.
+  The GNU Affero General Public License (AGPL-3.0) under which it is
+  released says the same.
+
+NO LIABILITY
+  The author - Andrew Thornett - accepts no liability for any loss, damage
+  or other problem arising from the use of the software or from being unable
+  to use it. That includes damage to equipment, loss or corruption of data,
+  and decisions or publications based on its results. Anyone who uses the
+  software does so entirely at their own risk.
+
+SECURITY
+  As far as we are aware the software has no security weaknesses, but we
+  cannot guarantee that there are none, so it must be used at your own risk.
+  Take the precautions you would take with any software: keep backups of
+  your data and run it on a computer and network you trust.
+
+PLEASE REPORT PROBLEMS
+  If you find a bug, a wrong result or anything that does not work as the
+  manual describes, please let me know - contact@astronomy.me.uk,
+  astronomy.me.uk, or Help > Send feedback in the program - with the version
+  number (in the title bar), what you did and what happened. Every report
+  helps to make the software better.
+
+Feedback and problem reports: contact@astronomy.me.uk

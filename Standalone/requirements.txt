@@ -1,0 +1,6 @@
+# Package versions VLF Analyser V2.1 has been tested with
+numpy>=1.24,<3
+matplotlib>=3.6,<4
+h5py>=3.8,<4
+# optional, used if present:
+# scipy>=1.10,<2
